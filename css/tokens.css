@@ -1,0 +1,93 @@
+/* pdfland 06 — школа английского для детей. Токены сняты со скриншотов Behance (масштаб 1440). */
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Manrope:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  /* Цвета */
+  --c-red: #F01010;            /* с макета: #F01010 */
+  --c-red-hover: #D50B0E;      /* состояние hover из ui-kit */
+  --c-blue: #1726CC;           /* с макета: #1726CC */
+  --c-blue-hover: #0F1BA8;
+  --c-ink: #161616;            /* основной текст и заголовки */
+  --c-ink-soft: #535353;       /* значения в контактах */
+  --c-muted: #858585;          /* ссылки «Посмотреть …» */
+  --c-page: #FCFBFC;           /* фон страницы и карточек */
+  --c-surface: #F2F2F2;        /* фон больших скруглённых блоков */
+  --c-surface-2: #E8E8E8;      /* фон картинок в карточках групп */
+  --c-grid: #EAEAEA;           /* линии сетки на сером блоке */
+  --c-white: #FFFFFF;
+  --c-wa: #7CC966;             /* WhatsApp */
+  --c-tg: #5BA9E3;             /* Telegram */
+  --c-line: #141414;           /* обводка «билетов» с ценами */
+
+  /* Шрифты */
+  --f-sans: "Manrope", system-ui, sans-serif;
+  /* На макете Maki-sans (рукописный). Ближайший бесплатный аналог с курсивными «т» и «д» — Comfortaa Bold + обводка. */
+  --f-hand: "Comfortaa", "Manrope", cursive;
+  --hand-stroke: 0.045em;
+
+  /* Размеры текста (desktop 1440) */
+  --fs-hero: 80px;     --lh-hero: 1.06;
+  --fs-h2: 68px;       --lh-h2: 1.17;
+  --fs-h2-me: 64px;    --lh-h2-me: 1.18;
+  --fs-hand-l: 55px;   /* «английскому языку», «на бесплатное» */
+  --fs-hand-m: 52px;   /* «Преимущества», «Сертификаты» */
+  --fs-hand-s: 37px;   /* «Групповые занятия» */
+  --fs-price: 66px;
+  --fs-h3: 28px;       /* «МЛАДШАЯ ГРУППА» */
+  --fs-card-title: 24px;
+  --fs-btn-l: 24px;
+  --fs-lead: 22px;     --lh-lead: 1.41;
+  --fs-body: 20px;     --lh-body: 1.4;
+  --fs-small: 18px;
+  --fs-xs: 15px;
+
+  /* Отступы */
+  --container: 1160px;
+  --gutter: 20px;          /* поля серых блоков от края экрана */
+  --section-gap: 150px;    /* между секциями (виден между CTA и FAQ) */
+  --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-20: 20px; --s-24: 24px;
+  --s-32: 32px; --s-40: 40px; --s-48: 48px; --s-64: 64px; --s-80: 80px; --s-100: 100px;
+
+  /* Радиусы */
+  --r-block: 60px;     /* серые блоки */
+  --r-card-l: 46px;    /* карточки групп, фото галереи, контакты */
+  --r-ticket: 40px;    /* «билеты» с ценами */
+  --r-card: 30px;      /* карточки преимуществ, сертификаты, белая вставка */
+  --r-acc: 26px;       /* пункты FAQ */
+  --r-icon: 10px;      /* квадратные иконки контактов */
+  --r-pill: 999px;
+
+  /* Размеры элементов */
+  --h-btn-l: 84px;     /* большая кнопка «Записаться на урок» */
+  --h-btn: 50px;       /* кнопки шапки */
+  --h-chip: 62px;
+  --h-tab: 79px;
+  --h-acc: 79px;
+
+  /* Тени */
+  --sh-red: 0 14px 32px rgba(240, 16, 16, 0.32);
+  --sh-red-s: 0 8px 20px rgba(240, 16, 16, 0.28);
+  --sh-card: 0 6px 30px rgba(0, 0, 0, 0.04);
+
+  /* Движение */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t: 220ms;
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --fs-hero: 60px; --fs-h2: 52px; --fs-h2-me: 50px;
+    --fs-hand-l: 44px; --fs-hand-m: 42px; --fs-hand-s: 32px; --fs-price: 54px;
+    --fs-h3: 26px; --fs-card-title: 22px; --fs-lead: 20px; --fs-body: 18px;
+    --section-gap: 110px; --r-block: 48px; --h-btn-l: 72px; --fs-btn-l: 21px;
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --fs-hero: 38px; --fs-h2: 34px; --fs-h2-me: 32px;
+    --fs-hand-l: 30px; --fs-hand-m: 30px; --fs-hand-s: 24px; --fs-price: 40px;
+    --fs-h3: 22px; --fs-card-title: 20px; --fs-lead: 17px; --fs-body: 16px; --fs-small: 16px;
+    --section-gap: 80px; --gutter: 10px; --r-block: 32px; --r-card-l: 30px; --r-ticket: 28px;
+    --r-card: 24px; --r-acc: 22px; --h-btn-l: 60px; --fs-btn-l: 18px; --h-tab: 60px; --h-acc: auto; --h-chip: 48px;
+  }
+}

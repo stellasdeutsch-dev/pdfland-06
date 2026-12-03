@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<link rel="stylesheet" href="{{ROOT}}css/tokens.css">
+<link rel="stylesheet" href="{{ROOT}}css/components.css">
+<link rel="stylesheet" href="{{ROOT}}css/blocks.css">
+<style>
+  .kit { padding: 60px 0 120px; }
+  .kit h1 { font-size: var(--fs-h2); line-height: 1.1; font-weight: 300; text-transform: uppercase; letter-spacing: -0.02em; }
+  .kit h2 { margin: 72px 0 24px; font-size: 28px; font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em; }
+  .kit__note { margin-top: 12px; color: var(--c-muted); font-size: var(--fs-small); }
+  .kit__row { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 32px; }
+  .kit__cell { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+  .kit__cap { font-size: 14px; color: var(--c-muted); }
+  .sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+  .sw div { border-radius: 20px; overflow: hidden; background: var(--c-white); box-shadow: var(--sh-card); font-size: 14px; }
+  .sw i { display: block; height: 90px; }
+  .sw span { display: block; padding: 10px 14px 12px; line-height: 1.35; }
+  .ty > * + * { margin-top: 20px; }
+  .ty small { -webkit-text-stroke: 0; display: block; font-size: 13px; color: var(--c-muted); font-weight: 400; text-transform: none; letter-spacing: 0; font-family: var(--f-sans); }
+  .kit__box { padding: 32px; border-radius: var(--r-card); background: var(--c-surface); }
+  .icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 12px; }
+  .icons div { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px; border-radius: 18px; background: var(--c-surface); font-size: 12px; color: var(--c-muted); text-align: center; word-break: break-word; }
+  .icons .icon { font-size: 30px; color: var(--c-ink); }
+  .radii { display: flex; flex-wrap: wrap; gap: 16px; }
+  .radii div { width: 140px; height: 100px; background: var(--c-surface); display: grid; place-items: center; font-size: 13px; }
+  @media (max-width: 600px) { .kit h2 { margin-top: 48px; font-size: 22px; } .kit__box { padding: 20px; } }
+</style>
+</head>
+<body>
+{{SPRITE}}
+<main class="kit wrap">
+  <h1>Компоненты <b class="t-bold">pdfland 06</b></h1>
+  <p class="kit__note">Витрина токенов и компонентов лендинга «Школа английского для детей». Состояния наведения показаны статично классом is-hover; на живых элементах они работают при наведении.</p>
+
+  <h2>Цвета</h2>
+  <div class="sw">
+    <div><i style="background:var(--c-red)"></i><span>--c-red<br>#F01010</span></div>
+    <div><i style="background:var(--c-red-hover)"></i><span>--c-red-hover<br>#D50B0E</span></div>
+    <div><i style="background:var(--c-blue)"></i><span>--c-blue<br>#1726CC</span></div>
+    <div><i style="background:var(--c-blue-hover)"></i><span>--c-blue-hover<br>#0F1BA8</span></div>
+    <div><i style="background:var(--c-ink)"></i><span>--c-ink<br>#161616</span></div>
+    <div><i style="background:var(--c-ink-soft)"></i><span>--c-ink-soft<br>#535353</span></div>
+    <div><i style="background:var(--c-muted)"></i><span>--c-muted<br>#858585</span></div>
+    <div><i style="background:var(--c-page);border-bottom:1px solid var(--c-grid)"></i><span>--c-page<br>#FCFBFC</span></div>
+    <div><i style="background:var(--c-surface)"></i><span>--c-surface<br>#F2F2F2</span></div>
+    <div><i style="background:var(--c-surface-2)"></i><span>--c-surface-2<br>#E8E8E8</span></div>
+    <div><i style="background:var(--c-wa)"></i><span>--c-wa<br>#7CC966</span></div>
+    <div><i style="background:var(--c-tg)"></i><span>--c-tg<br>#5BA9E3</span></div>
+  </div>
+
+  <h2>Типографика</h2>
+  <div class="ty">
+    <p class="h-hero"><small>Hero · Manrope 300/800 · 80/1.06</small><b class="t-bold">Научу</b> вашего ребенка</p>
+    <p class="h2"><small>H2 · Manrope 300/800 · 68/1.17</small><b class="t-bold">Варианты</b> занятий</p>
+    <p class="t-hand t-blue" style="font-size:var(--fs-hand-l)"><small>Рукописный · Comfortaa 700 + обводка (замена Maki-sans) · 55</small>английскому языку</p>
+    <p class="group__name"><small>H3 · Manrope 700 · 28</small>Младшая группа</p>
+    <p class="adv-card__title"><small>Заголовок карточки · Manrope 800 · 24</small>Методика</p>
+    <p style="font-size:var(--fs-lead);line-height:var(--lh-lead)"><small>Лид · 22/1.41</small>С радостью помогу вашему ребенку пройти путь в изучении английского, <b>начиная с детского сада</b>.</p>
+    <p style="font-size:var(--fs-body);line-height:var(--lh-body)"><small>Основной · 20/1.4</small>Наша задача в этом возрасте максимально эффективно подготовиться к школьному английскому.</p>
+    <p class="ticket__price" style="justify-self:start"><small>Цена · Manrope 800 · 66</small>9600₽</p>
+  </div>
+
+  <h2>Радиусы</h2>
+  <div class="radii">
+    <div style="border-radius:var(--r-block)">60 · блок</div>
+    <div style="border-radius:var(--r-card-l)">46 · карточка L</div>
+    <div style="border-radius:var(--r-ticket)">40 · билет</div>
+    <div style="border-radius:var(--r-card)">30 · карточка</div>
+    <div style="border-radius:var(--r-acc)">26 · аккордеон</div>
+    <div style="border-radius:var(--r-icon)">10 · иконка</div>
+  </div>
+
+  <h2>Главная кнопка</h2>
+  <div class="kit__row">
+    <div class="kit__cell"><span class="kit__cap">Обычное</span><a class="btn-cta" href="#"><span class="btn-cta__main">Записаться на урок</span><span class="btn-cta__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up-right"/></svg></span></a></div>
+    <div class="kit__cell"><span class="kit__cap">Наведение</span><a class="btn-cta is-hover" href="#"><span class="btn-cta__main">Записаться на урок</span><span class="btn-cta__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up-right"/></svg></span></a></div>
+  </div>
+
+  <h2>Кнопки шапки и контактов</h2>
+  <div class="kit__row">
+    <div class="kit__cell"><span class="kit__cap">Обычное</span><div class="kit__row" style="gap:13px">
+      <a class="btn btn--wa" href="#" style="width:169px"><svg class="icon"><use href="#icon-whatsapp"/></svg>What`s App</a>
+      <a class="btn btn--tg" href="#" style="width:149px"><svg class="icon"><use href="#icon-telegram"/></svg>Telegram</a>
+      <a class="btn btn--red" href="#" style="width:173px">Оставить заявку</a>
+      <a class="btn-round" href="#" aria-label="Меню"><svg class="icon"><use href="#icon-burger"/></svg></a></div></div>
+    <div class="kit__cell"><span class="kit__cap">Наведение</span><div class="kit__row" style="gap:13px">
+      <a class="btn btn--wa is-hover" href="#" style="width:169px"><svg class="icon"><use href="#icon-whatsapp"/></svg>What`s App</a>
+      <a class="btn btn--tg is-hover" href="#" style="width:149px"><svg class="icon"><use href="#icon-telegram"/></svg>Telegram</a>
+      <a class="btn btn--red is-hover" href="#" style="width:173px">Оставить заявку</a>
+      <a class="btn-round is-hover" href="#" aria-label="Меню"><svg class="icon"><use href="#icon-burger"/></svg></a></div></div>
+  </div>
+
+  <h2>Ссылки</h2>
+  <div class="kit__row">
+    <div class="kit__cell"><span class="kit__cap">Обычное</span><a class="link-arrow" href="#"><span class="link-arrow__dot"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>Дипломы и сертификаты</a></div>
+    <div class="kit__cell"><span class="kit__cap">Наведение</span><a class="link-arrow is-hover" href="#"><span class="link-arrow__dot"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>Дипломы и сертификаты</a></div>
+    <div class="kit__cell"><span class="kit__cap">Обычное</span><a class="link-more" href="#">Посмотреть обзор платформы</a></div>
+    <div class="kit__cell"><span class="kit__cap">Наведение</span><a class="link-more is-hover" href="#">Посмотреть обзор платформы</a></div>
+  </div>
+
+  <h2>Плашки и бейджи</h2>
+  <div class="kit__row">
+    <span class="tag">Вашему ребенку 4-5 лет</span>
+    <span class="chip"><svg class="icon"><use href="#icon-schedule"/></svg>8 занятий за месяц</span>
+    <span class="chip"><svg class="icon"><use href="#icon-alarm"/></svg>Занятие 45 минут</span>
+    <span class="free"><span class="free__badge"><svg class="icon"><use href="#icon-free-badge"/></svg><span>FREE</span></span><span>Первый урок <br>бесплатно!</span></span>
+  </div>
+
+  <h2>Переключатель</h2>
+  <div class="kit__row">
+    <div class="kit__cell"><span class="kit__cap">Активна первая вкладка, вторая при наведении</span>
+      <div class="tabs" role="tablist"><button class="tabs__btn" role="tab" aria-selected="true">Сертификаты</button><button class="tabs__btn is-hover" role="tab" aria-selected="false">Видеоотзывы</button></div></div>
+  </div>
+
+  <h2>Аккордеон</h2>
+  <div style="max-width:580px">
+    <details class="acc" open><summary>Открытый пункт<span class="acc__chev"><svg class="icon"><use href="#icon-chevron-down"/></svg></span></summary><p class="acc__body">Занятия как в группах, так и индивидуально длятся 45 минут.</p></details>
+    <details class="acc"><summary>Закрытый пункт<span class="acc__chev"><svg class="icon"><use href="#icon-chevron-down"/></svg></span></summary><p class="acc__body">Текст ответа.</p></details>
+    <details class="acc is-hover"><summary>Закрытый, наведение<span class="acc__chev"><svg class="icon"><use href="#icon-chevron-down"/></svg></span></summary><p class="acc__body">Текст ответа.</p></details>
+  </div>
+
+  <h2>Поля формы</h2>
+  <div class="kit__row" style="align-items:flex-start">
+    <div class="kit__cell" style="width:min(380px,100%)"><span class="kit__cap">Обычное</span><label class="field" style="width:100%"><svg class="icon"><use href="#icon-user"/></svg><input type="text" placeholder="Ваше имя"></label></div>
+    <div class="kit__cell" style="width:min(380px,100%)"><span class="kit__cap">Наведение</span><label class="field is-hover" style="width:100%"><svg class="icon"><use href="#icon-phone"/></svg><input type="tel" placeholder="Ваш номер телефона"></label></div>
+    <div class="kit__cell" style="width:min(380px,100%)"><span class="kit__cap">Фокус</span><label class="field is-focus" style="width:100%"><svg class="icon"><use href="#icon-user"/></svg><input type="text" value="Анна"></label></div>
+    <div class="kit__cell" style="width:min(380px,100%)"><span class="kit__cap">Согласие</span><label class="check"><input type="checkbox" checked><span>Нажимая на кнопку, я даю согласие на обработку персональных данных</span></label></div>
+  </div>
+
+  <h2>Списки</h2>
+  <div class="kit__row" style="align-items:flex-start">
+    <ul class="dots" style="font-size:var(--fs-body)"><li>Красные точки</li><li>Основной список</li></ul>
+    <ul class="dots dots--blue" style="font-size:var(--fs-body)"><li>Синие точки</li><li>Во вставке группы</li></ul>
+  </div>
+
+  <h2>Карточки</h2>
+  <div class="kit__row" style="align-items:flex-start">
+    <div class="kit__cell"><span class="kit__cap">Карточка преимущества</span>
+      <article class="adv-card lift" style="width:360px;max-width:100%"><h3 class="adv-card__title">Методика</h3><p class="adv-card__text">работы с детьми <br>В.Н. Мещеряковой</p><img class="adv-card__img" src="{{ROOT}}assets/img/06_img_07.webp" width="360" height="300" alt=""></article></div>
+    <div class="kit__cell"><span class="kit__cap">Наведение: подъём и тень</span>
+      <article class="adv-card lift is-hover" style="width:360px;max-width:100%"><h3 class="adv-card__title">13 лет</h3><p class="adv-card__text">преподавательского <br>опыта</p><img class="adv-card__img" src="{{ROOT}}assets/img/06_img_08.webp" width="360" height="300" alt=""></article></div>
+    <div class="kit__cell"><span class="kit__cap">Контакт</span>
+      <div class="kit__box"><ul class="contacts__list"><li><span class="ico-sq"><svg class="icon"><use href="#icon-phone"/></svg></span><span><b>Номер телефона:</b><span>+7 (900) 000-00-00</span></span></li></ul></div></div>
+  </div>
+
+  <h2>Иконки</h2>
+  <div class="icons">{{ICONS}}</div>
+</main>
+</body>
+</html>
